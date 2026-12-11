@@ -57,4 +57,4 @@ Compiled under **ASTM D4727**, **UFC Rule 41**, and **NMFC Item 222** guidelines
 - **Standard Single-Parcel Envelope (UPS/FedEx Ground reference):** up to `150 lb` actual gross weight, `108 in` max length, `165 in` max length + girth. Shipments exceeding these thresholds require LTL freight.
 - **Certificate Shapes:** Rectangular stamp for Edge Crush Test (`ECT`); round stamp for `Mullen` burst (single/double-wall) and Beach `Puncture` (triple-wall).
 
-See interactive packaging calculators at [Packrift DIM Weight Calculator](https://packrift.com/pages/dim-weight-calculator) and [Packrift Box Size Finder](https://packrift.com/pages/box-size-finder).
+Use the interactive [Corrugated Box ECT & Mullen Burst Strength Lookup](https://packrift.com/pages/corrugated-box-ect-mullen-burst-strength-lookup), plus [Packrift DIM Weight Calculator](https://packrift.com/pages/dim-weight-calculator) and [Packrift Box Size Finder](https://packrift.com/pages/box-size-finder).

@@ -3,6 +3,7 @@
 Open-source **CSV, JSON, and Markdown reference tables** plus a zero-dependency Python 3 helper covering **ASTM D4727 / UFC Rule 41 / NMFC Item 222** corrugated fiberboard grades (**ECT-23 through ECT-71** single- and double-wall, **ECT-67 through ECT-112** triple-wall, and **Mullen 125# through 350#** burst ratings), **flute calipers (`A`, `B`, `C`, `E`, `F`, `BC`, `EB`)**, maximum gross weights, united inches (`L + W + H`), and **Box Maker's Certificate (BMC)** single-parcel rules.
 
 Shop stock corrugated cartons or calculate billable parcel weight at Packrift:
+- [Interactive Corrugated Box ECT & Mullen Burst Strength Lookup](https://packrift.com/pages/corrugated-box-ect-mullen-burst-strength-lookup)
 - [Corrugated Boxes](https://packrift.com/collections/corrugated-boxes)
 - [Shipping Boxes](https://packrift.com/collections/shipping-boxes)
 - [DIM Weight Calculator](https://packrift.com/pages/dim-weight-calculator)
