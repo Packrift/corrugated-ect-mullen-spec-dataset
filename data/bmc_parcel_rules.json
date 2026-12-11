@@ -1,0 +1,59 @@
+{
+  "standards": [
+    "ASTM D4727 / D4727M \u2014 Standard Specification for Corrugated and Solid Fiberboard Sheet Stock and Container Grades",
+    "UFC Rule 41 \u2014 Uniform Freight Classification (Rail) Fiberboard Box Requirements",
+    "NMFC Item 222 \u2014 National Motor Freight Classification (LTL Motor Freight) Box Specifications"
+  ],
+  "certificate_types": {
+    "ECT": {
+      "shape": "rectangular",
+      "measures": "Edgewise compressive stacking strength (lbf/in, TAPPI T 811 / T 839)",
+      "required_markings": [
+        "Statement: 'This singlewall/doublewall/triplewall box meets all construction requirements of applicable freight classification'",
+        "Edge Crush Test (ECT) rating in lbs/in",
+        "Size limit (united inches = L + W + D outside dimensions)",
+        "Gross weight limit (lbs, box plus contents)",
+        "Box maker name, city, and state"
+      ],
+      "best_for": "Palletized warehousing, vertical stacking strength, lighter board weight, lower shipping/material cost"
+    },
+    "Mullen": {
+      "shape": "round",
+      "measures": "Hydraulic bursting strength perpendicular to board face (psi / lb per sq in, TAPPI T 810)",
+      "required_markings": [
+        "Statement: 'This singlewall/doublewall box meets all construction requirements of applicable freight classification'",
+        "Bursting test rating in lbs per sq in",
+        "Minimum combined weight of facings (lbs per 1,000 sq ft / MSF)",
+        "Size limit (united inches = L + W + D outside dimensions)",
+        "Gross weight limit (lbs, box plus contents)",
+        "Box maker name, city, and state"
+      ],
+      "best_for": "Single-parcel automated conveyor sortation, dense/sharp-edged contents, high puncture or drop risk"
+    },
+    "Puncture": {
+      "shape": "round",
+      "measures": "Beach puncture resistance for triple-wall board (in-oz per in of tear)",
+      "required_markings": [
+        "Triplewall construction compliance statement",
+        "Minimum puncture test units (700, 900, 1100, or 1300)",
+        "Minimum combined weight of facings (lbs/MSF)",
+        "Size limit (united inches) and gross weight limit (lbs)",
+        "Box maker name, city, and state"
+      ],
+      "best_for": "Triple-wall pallet bulk bins (gaylords) and heavy freight crates"
+    }
+  },
+  "parcel_carrier_envelope_reference": {
+    "max_single_parcel_weight_lb": 150,
+    "max_single_parcel_length_in": 108,
+    "max_length_plus_girth_in": 165,
+    "length_plus_girth_formula": "L + 2 * (W + H), where L is the longest side",
+    "united_inches_formula": "L + W + H (outside dimensions)",
+    "recommended_minimum_parcel_grade": "SW-ECT-32 (or SW-MULLEN-200 for heavy/sharp single-parcel handling)",
+    "notes": [
+      "BMC maximum gross weights assume uniform load distribution, intact flaps sealed with proper tape, and dry ambient storage (50% RH, 73F standard TAPPI conditioning).",
+      "High humidity, overhang on pallets, and long-term vertical stacking reduce safe corrugated compression load; apply a packaging safety factor (commonly 3x to 5x) with McKee formula box compression testing (BCT) for palletized stacks.",
+      "Always confirm current UPS, FedEx, USPS, or LTL carrier packaging tariff schedules for damage-claim eligibility on parcels above 70 lb."
+    ]
+  }
+}

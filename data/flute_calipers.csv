@@ -1,0 +1,8 @@
+flute,wall_type,nominal_caliper_in,caliper_fraction_in,nominal_caliper_mm,flutes_per_ft_min,flutes_per_ft_max,take_up_factor,stacking_strength,flat_crush,printability,typical_use
+A,single-wall,0.188,3/16,4.8,33,39,1.54,high,low,fair,"Inner pads, cushioning inserts, and fragile-item outer cartons"
+B,single-wall,0.125,1/8,3.2,47,53,1.32,medium,high,good,"Die-cut mailers, canned goods trays, high-speed auto-pack lines"
+C,single-wall,0.156,5/32,4.0,38,42,1.43,high,medium-high,good,Default single-wall flute for standard RSC shipping cartons
+E,single-wall,0.063,1/16,1.6,90,96,1.27,low,very-high,excellent,"Retail literature mailers, subscription boxes, cosmetics cartons"
+F,single-wall,0.031,1/32,0.8,125,131,1.22,low,very-high,excellent,"Micro-flute clamshells, rigid folding-carton replacements"
+BC,double-wall,0.281,9/32,7.1,85,95,,very-high,high,good,Most common double-wall combination; balances puncture and stacking
+EB,double-wall,0.188,3/16,4.8,137,149,,high,very-high,excellent,High-graphic heavy retail boxes and compact transit strength

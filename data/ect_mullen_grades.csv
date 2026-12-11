@@ -1,0 +1,27 @@
+grade_id,wall_type,test_method,ect_lbf_in,ect_kn_m,mullen_psi_equiv,puncture_in_oz_equiv,min_combined_facings_lb_msf,max_gross_weight_lb,max_united_inches,bmc_shape,typical_use
+SW-ECT-23,single-wall,ECT,23,4.0,125,,,20,40,rectangular,Lightweight retail mailers and inner cartons
+SW-ECT-26,single-wall,ECT,26,4.6,150,,,35,50,rectangular,Light e-commerce soft goods and consumer items
+SW-ECT-29,single-wall,ECT,29,5.1,175,,,50,60,rectangular,Standard palletized light-to-medium cartons
+SW-ECT-32,single-wall,ECT,32,5.6,200,,,65,75,rectangular,Most common commercial RSC shipping and storage box
+SW-ECT-40,single-wall,ECT,40,7.0,250,,,80,85,rectangular,Heavier palletized products and denser kits
+SW-ECT-44,single-wall,ECT,44,7.7,275,,,95,95,rectangular,Heavy-duty single-wall moving and stacking cartons
+SW-ECT-55,single-wall,ECT,55,9.6,350,,,120,105,rectangular,Maximum-strength single-wall industrial containers
+DW-ECT-42,double-wall,ECT,42,7.4,200,,,80,85,rectangular,Extra cushioning and puncture protection for fragile goods
+DW-ECT-48,double-wall,ECT,48,8.4,275,,,100,95,rectangular,Standard double-wall parcel and LTL distribution boxes
+DW-ECT-51,double-wall,ECT,51,8.9,350,,,120,105,rectangular,Heavy industrial components and high-stack palletization
+DW-ECT-61,double-wall,ECT,61,10.7,400,,,140,110,rectangular,Very heavy machinery parts and export master cartons
+DW-ECT-71,double-wall,ECT,71,12.4,500,,,160,115,rectangular,Heavy LTL bulk cartons (check carrier tariff for exact UI cap)
+TW-ECT-67,triple-wall,ECT,67,11.7,,700,,240,110,rectangular,Palletized gaylords and light wood-crate replacements
+TW-ECT-80,triple-wall,ECT,80,14.0,,900,,260,115,rectangular,Heavy bulk LTL and automotive component shipping
+TW-ECT-90,triple-wall,ECT,90,15.8,,1100,,280,120,rectangular,High-compression bulk freight and export containers
+TW-ECT-112,triple-wall,ECT,112,19.6,,1300,,300,125,rectangular,Maximum-duty triple-wall freight and air/ocean crates
+SW-MULLEN-125,single-wall,Mullen,23,4.0,125,,52,20,40,round,Burst-rated light cartons and protective inner packs
+SW-MULLEN-150,single-wall,Mullen,26,4.6,150,,66,35,50,round,Burst-rated light single-parcel shipments
+SW-MULLEN-175,single-wall,Mullen,29,5.1,175,,75,50,60,round,Burst-rated medium retail and distribution cartons
+SW-MULLEN-200,single-wall,Mullen,32,5.6,200,,84,65,75,round,Standard single-parcel burst-rated carton for rough sortation
+SW-MULLEN-250,single-wall,Mullen,40,7.0,250,,111,80,85,round,Sharp-edged hardware and heavy small-parcel shipments
+SW-MULLEN-275,single-wall,Mullen,44,7.7,275,,138,95,95,round,High-puncture heavy-duty single-wall shipping boxes
+SW-MULLEN-350,single-wall,Mullen,55,9.6,350,,180,120,105,round,Maximum burst-rated single-wall metal parts and dense freight
+DW-MULLEN-200,double-wall,Mullen,42,7.4,200,,92,80,85,round,Burst-rated double-wall protection for fragile parcel shipments
+DW-MULLEN-275,double-wall,Mullen,48,8.4,275,,110,100,95,round,Burst-rated heavy double-wall boxes for industrial parcel delivery
+DW-MULLEN-350,double-wall,Mullen,51,8.9,350,,126,120,105,round,High-burst heavy-duty double-wall industrial and export cartons
